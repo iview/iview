@@ -18,6 +18,7 @@
     },
     "include": [
         "types/*.ts",
+        "test/types/*.d.ts",
     ],
     "exclude": ["node_modules"]
 }

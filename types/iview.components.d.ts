@@ -36,6 +36,7 @@ export { InputNumber } from './input-number';
 export { Scroll } from './scroll';
 export { Split } from './split';
 export { Layout } from './layout';
+export { List, ListItem, ListItemMeta } from './list';
 export { LoadingBar, LoadingBarStatic, LoadingBarConfig } from './loading-bar';
 export { Menu, MenuGroup, MenuItem, Submenu } from './menu';
 export { Message, MessageStatic, MessageConfig } from './message';
@@ -50,7 +51,7 @@ export { Select, Option, OptionGroup } from './select';
 export { Sider } from './sider';
 export { Slider } from './slider';
 export { Spin } from './spin';
-export { Steps, StepsStep } from './steps';
+export { Steps, StepsStep, StepsStep as Step } from './steps';
 export { Switch, Switch as ISwitch } from './switch';
 export {
   Table,
